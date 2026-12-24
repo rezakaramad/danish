@@ -23,8 +23,15 @@
 | Jeg studerer / læser … | I study … |
 | Jeg er i gang med en bachelor. | I'm doing a bachelor's (right now). |
 
-**i gang med** = "in progress with", from gang (movement). Pattern: **[subject] + er i gang med + [noun / at + verb]**.
-- Jeg er i gang med at lære dansk. — I'm (in the middle of) learning Danish.
+**i gang med** = "busy with / in the middle of".
+
+- *gang* = going, movement (related to *at gå*, to go)
+- *i gang* = literally "in motion" → in progress
+- *i gang med* = in progress **with** something
+
+Pattern: **[subject] + er i gang med + [noun / at + verb]**.
+- Jeg er i gang med en bachelor. — I'm doing a bachelor's (right now).
+- Jeg er i gang med at lære dansk. — I'm in the middle of learning Danish.
 
 **Finishing**:
 - Hvornår blev du færdig med din uddannelse? — When did you finish your education?
